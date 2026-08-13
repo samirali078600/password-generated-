@@ -1,0 +1,6 @@
+{
+  "name": "SecureGen X",
+  "description": "Generate. Protect. Control. Premium browser-based cybersecurity password suite, analyzer, encrypted local vault, and privacy engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
